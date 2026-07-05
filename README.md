@@ -56,9 +56,9 @@ ACL ARR 2026 May Submission, preferred venue: EMNLP. This collaboration with Pro
 
 ## Selected Publications
 
-- Chun, Y., Hur, J., & Hwang, J. (2024). **[AI Technology Specialization and National Competitiveness](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0301091)**. *PLOS ONE*.
-- Chun, Y., & Hwang, J. (2024). **[The Nexus of Artificial Intelligence and Green Innovation: A Cross-Density Analysis at the Country Level](https://link.springer.com/article/10.1007/s13132-024-02076-8)**. *Journal of the Knowledge Economy*.
-- Hur, J., Chun, Y., Hwang, J., & Kim, K. (2024). **[The moderating role of design innovation in the relationship between technology complexity and firm performance](https://www.tandfonline.com/doi/full/10.1080/09537325.2024.2336555)**. *Technology Analysis & Strategic Management*.
+- **Chun, Y.**, Hur, J., & Hwang, J. (2024). **[AI Technology Specialization and National Competitiveness](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0301091)**. *PLOS ONE*.
+- **Chun, Y.**, & Hwang, J. (2024). **[The Nexus of Artificial Intelligence and Green Innovation: A Cross-Density Analysis at the Country Level](https://link.springer.com/article/10.1007/s13132-024-02076-8)**. *Journal of the Knowledge Economy*.
+- Hur, J., **Chun, Y.**, Hwang, J., & Kim, K. (2024). **[The moderating role of design innovation in the relationship between technology complexity and firm performance](https://www.tandfonline.com/doi/full/10.1080/09537325.2024.2336555)**. *Technology Analysis & Strategic Management*.
 
 ## Teaching, Tools, and Service
 
