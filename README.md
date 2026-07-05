@@ -68,9 +68,9 @@ ACL ARR 2026 May Submission, preferred venue: EMNLP. This collaboration with Pro
 
 ## Patent
 
-- Chun, Y., Park, Y., Yoon, J., & Lee, S. (2025). **Method, Server and Computer Program for Dynamically Adjusting Value Information**.  
+- **Chun, Y.**, Park, Y., Yoon, J., & Lee, S. (2025). **Method, Server and Computer Program for Dynamically Adjusting Value Information**.  
   A value-alignment method for generative AI systems that combines multi-agent debate and reinforcement-learning-based reward modeling.
-- Chun, Y., Choi, C., Kim, E., Lee, K., Jeong, J., Kim, E., Oh, M., Jang, J., & Chang, B. (2026). **Reasoning-Chain Hijacking Attack and Trajectory-Based Detection Method for Agentic AI**.  
+- **Chun, Y.**, Choi, C., Kim, E., Lee, K., Jeong, J., Kim, E., Oh, M., Jang, J., & Chang, B. (2026). **Reasoning-Chain Hijacking Attack and Trajectory-Based Detection Method for Agentic AI**.  
   Patent application, REF-NO: P20260256.
 
 ## Contact
