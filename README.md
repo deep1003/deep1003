@@ -40,9 +40,10 @@ The visualization supports reference-space exploration, Korea activation, and re
   Reproducibility release: [deep1003/moral-orientation-calibration](https://github.com/deep1003/moral-orientation-calibration)  
   Announcement: [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7467808732031127553/)
 
-- **KidnapRAG: A Black-Box Attack for Hijacking Reasoning in Agentic Retrieval-Augmented Generation Systems**  
+- **[KidnapRAG: A Black-Box Attack for Hijacking Reasoning in Agentic Retrieval-Augmented Generation Systems](https://arxiv.org/abs/2607.00422)**  
   ACL ARR 2026 May Submission, preferred venue: EMNLP. This collaboration with Prof. Buru Chang's research group at Korea University studies black-box poisoning attacks against Agentic RAG systems. The paper proposes KidnapRAG, a sequential attack that uses three role-specific poisoned documents - Bait, Chain-Link, and Mal-Ins - to attract initial retrieval, redirect query reformulation, and inject attacker-controlled evidence into the reasoning chain.  
-  Keywords: RAG attack, Agentic RAG, AI security, black-box poisoning, retrieval-augmented generation. Public manuscript link pending.
+  Keywords: RAG attack, Agentic RAG, AI security, black-box poisoning, retrieval-augmented generation.  
+  Preprint: [arXiv:2607.00422](https://arxiv.org/abs/2607.00422) · Code: [chanwoochoi316/KidnapRAG](https://github.com/chanwoochoi316/KidnapRAG)
 
 ## Research Areas
 
