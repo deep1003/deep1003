@@ -1,0 +1,51 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Youngsam Chun research profile banner</title>
+  <desc id="desc">A research profile banner for responsible AI, AI governance, innovation economics, and semantic knowledge systems.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#10243E"/>
+      <stop offset="0.52" stop-color="#176B78"/>
+      <stop offset="1" stop-color="#E09F3E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(880 85) rotate(128) scale(420 260)">
+      <stop stop-color="#CFF7EA" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#CFF7EA" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#06111F" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="26" fill="url(#glow)"/>
+
+  <g opacity="0.26">
+    <path d="M745 42C815 82 859 137 916 126C973 115 998 38 1062 43C1127 48 1153 128 1200 165V360H700C652 290 653 202 690 139C712 101 719 75 745 42Z" fill="#F8DDA4"/>
+    <path d="M0 286C72 235 132 231 181 251C230 271 244 315 302 319C360 323 389 286 438 287C490 288 528 321 558 360H0V286Z" fill="#4EC9B0"/>
+  </g>
+
+  <g stroke="#F7FAFC" stroke-opacity="0.25" stroke-width="1.5">
+    <path d="M725 236C774 184 826 186 878 215C935 247 984 246 1034 190"/>
+    <path d="M733 281C786 248 831 250 884 277C930 300 989 304 1047 263"/>
+    <path d="M775 92L843 132L913 91L982 134L1051 93"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="72" y="58" width="650" height="244" rx="20" fill="#071526" fill-opacity="0.55"/>
+    <rect x="72.75" y="58.75" width="648.5" height="242.5" rx="19.25" stroke="#D8FFF5" stroke-opacity="0.18" stroke-width="1.5"/>
+  </g>
+
+  <text x="112" y="125" fill="#F8FBFD" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="54" font-weight="760">Youngsam Chun</text>
+  <text x="114" y="170" fill="#CFF7EA" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="650">Responsible AI · AI Innovation · Policy Analytics</text>
+  <text x="114" y="219" fill="#EDF6F9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="450">Studying how AI reshapes scientific discovery, technological</text>
+  <text x="114" y="251" fill="#EDF6F9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="450">innovation, industrial competition, and public policy.</text>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">
+    <rect x="785" y="82" width="232" height="44" rx="22" fill="#F8FBFD" fill-opacity="0.9"/>
+    <text x="808" y="110" fill="#10243E">Responsible AI Governance</text>
+    <rect x="820" y="146" width="245" height="44" rx="22" fill="#10243E" fill-opacity="0.72"/>
+    <text x="844" y="174" fill="#F8FBFD">Patent &amp; Scientometric Analytics</text>
+    <rect x="770" y="210" width="252" height="44" rx="22" fill="#E09F3E" fill-opacity="0.92"/>
+    <text x="794" y="238" fill="#071526">RAG Security &amp; Value Alignment</text>
+  </g>
+</svg>
