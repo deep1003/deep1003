@@ -19,6 +19,12 @@ I study how artificial intelligence reshapes scientific discovery, technological
 | **Physical AI Risk Taxonomy** | Interactive L4 risk-card taxonomy for Physical AI systems, including embodied AI, humanoids, robots, drones, autonomous vehicles, and cyber-physical systems. The release includes 182 L4 risk cards, bilingual definitions, evidence justifications, references, curation data, audit logs, and methodology files. | [Live site](https://deep1003.github.io/Physical-AI-Risk-Taxonomy/) · [Repository](https://github.com/deep1003/Physical-AI-Risk-Taxonomy) |
 | **AI Topic Space** | Interactive semantic map of AI topics across policy reports, academic papers, and patents. The project builds a four-level topic hierarchy from analytical domain to fine-grained AI key phrases, with Korea activation and relative topic-gap analysis. | [Live site](https://deep1003.github.io/AI_Topic_Space.github.io/) · [Repository](https://github.com/deep1003/AI_Topic_Space.github.io) · [Dataset](https://huggingface.co/datasets/deep1003/ai-topic-space-korea) |
 
+### STPI Projects
+
+| Project | Focus | Links |
+|---|---|---|
+| **PATSTAT Online AI Patent Source Data Collector** | A reproducible notebook workflow for collecting year-specific AI patent source data from PATSTAT Online under query-cost, query-length, and download-size constraints. It automates six relational query groups and creates a local one-row-per-patent master file. | [Repository](https://github.com/deep1003/patstat-online-ai-patent-collector) |
+
 ## Recent Work
 
 ### Silent failure of moral alignment in large language model evaluators
