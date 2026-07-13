@@ -24,6 +24,7 @@ I study how artificial intelligence reshapes scientific discovery, technological
 | Project | Focus | Links |
 |---|---|---|
 | **PATSTAT Online AI Patent Source Data Collector** | A reproducible notebook workflow for collecting year-specific AI patent source data from PATSTAT Online under query-cost, query-length, and download-size constraints. It automates six relational query groups and creates a local one-row-per-patent master file. | [Repository](https://github.com/deep1003/patstat-online-ai-patent-collector) |
+| **PATSTAT AI Complete Master, 1950–2026** | A research-ready master dataset of 2,330,553 unique AI patent applications with 175 variables. The release is partitioned by priority-year period and includes Parquet data, processing code, quality metadata, checksums, and a technical report based on PATSTAT Online 2026 Spring. | [Dataset](https://huggingface.co/datasets/deep1003/PATSTAT-AI-Complete-Master-1950-2026) |
 
 ## Recent Work
 
