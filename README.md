@@ -29,6 +29,12 @@ I study how artificial intelligence reshapes scientific discovery, technological
 
 ## Recent Work
 
+### A Smile Blinds the Judge: Role-Blind Valence Pooling in Vision-Language Models
+
+Working paper with **Isa Weisha Wang**, July 2026. This study examines whether vision-language models bind facial expressions to the narrative roles of their bearers when judging a fixed cinematic scene. Using a controlled poisoned-apple scene from *Snow White* and a matched human-rating arm, the project tests whether a victim's and a perpetrator's expressions are interpreted through story structure or pooled as role-blind surface valence.
+
+[Human questionnaire](https://deep1003.github.io/study-fbi-survey/) · [Questionnaire repository](https://github.com/deep1003/study-fbi-survey)
+
 ### Silent failure of moral alignment in large language model evaluators
 
 Under review at *Scientific Reports*, June 2026. This work examines failure modes in LLM-based moral alignment evaluation and connects model judgments to measurement-theoretic concerns.
