@@ -32,7 +32,7 @@ Reproducibility release for *Silent failure of moral alignment in large language
 Public GitHub Pages frontend for the Study FBI human questionnaire on context-dependent aesthetic judgment. Anonymous server-side response collection.
 [Questionnaire](https://deep1003.github.io/study-fbi-survey/)
 
-Related paper, code hosted elsewhere: **[KidnapRAG](https://arxiv.org/abs/2607.00422)** — black-box attack hijacking reasoning in agentic RAG systems. [Code](https://github.com/chanwoochoi316/KidnapRAG)
+Related paper, code hosted elsewhere: **[KidnapRAG](https://arxiv.org/abs/2607.00422)** — black-box attack hijacking reasoning in agentic RAG systems. **EMNLP 2026 Main Conference.** [Code](https://github.com/chanwoochoi316/KidnapRAG)
 
 ## Data and analytics
 
